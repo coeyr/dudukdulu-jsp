@@ -4,8 +4,8 @@ DudukDulu is a dine-in food ordering web app. Customers select a table,
 browse the menu, place an order, and pay. Admins manage menus, tables,
 categories, payment methods, and orders.
 
-> **Website link:** [link]\
-**Repository Link:**  https://github.com/ridazzahra/dudukdulu.git
+> **Website link:** https://dudukdulu-jsp.vercel.app/\
+**Repository Link:**  https://github.com/coeyr/dudukdulu-jsp.git
 
 ## Features
 **Customer**
